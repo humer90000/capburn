@@ -1,0 +1,15 @@
+[project]
+name = "capburn"
+version = "0.1.0"
+description = "Word captions on a video you already shot"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "faster-whisper>=1.1.0",
+    "av>=11,<16",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
